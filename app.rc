@@ -1,0 +1,4 @@
+// 应用程序图标资源（exe 文件图标 + 窗口左上角图标），ID=101 与 main.rs 中 ICON_ID 一致
+101 ICON "icon.ico"
+// 清单资源：启用 Common Controls v6（主题化滚动条等）与 DPI 感知
+1 24 "app.manifest"

@@ -1,0 +1,6 @@
+# Windows 项目：源码统一 CRLF，二进制不做换行转换
+* text=auto eol=crlf
+*.exe binary
+*.ico binary
+*.res binary
+*.png binary

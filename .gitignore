@@ -1,0 +1,12 @@
+# 构建产物
+*.exe
+*.pdb
+app.res
+*.zip
+
+# 测试临时目录
+test_run/
+_zip_stage/
+
+# 运行时生成
+序号记录.txt
