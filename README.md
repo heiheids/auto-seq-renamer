@@ -36,7 +36,7 @@ Trumpet.mp3 →  Trumpet_20261209_000003.mp3
 
 ## 快速开始
 
-1. 到 [Releases](https://github.com/heiheids/auto-seq-renamer/releases/latest) 下载 `防重名自添序号器.exe`
+1. 到 [Releases](https://github.com/heiheids/auto-seq-renamer/releases/latest) 下载 `auto-seq-renamer.exe`（即「防重名自添序号器」主程序，附件用 ASCII 名以兼容下载链接，下载后可自行改名）
 2. 把它放进**需要监控的文件夹**
 3. 双击运行 → 点击窗口顶部 **「开始监控」**（按钮显示「正在监控」即生效）
 4. 往该文件夹写入文件，即可看到自动改名与记录
